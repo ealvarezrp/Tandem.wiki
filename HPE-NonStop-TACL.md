@@ -52,6 +52,17 @@ CPU 1, backup process in CPU 2February 20, 1992 9:15:23
 
 (Invoking $SYSTEM.SYSTEM.TACLLOCL)(Invoking $GERT.STEIN.TACLCSTM)1> 
 
-2> LOGON SUPPORT.ALICE
-Password:
 
+### Displaying Your Information
+10> WHO
+Home terminal: $TJ3.#33TACL 
+process: \MEL.$TJ33Primary CPU: 5 (VLX)  
+Backup CPU:     4 (VLX)
+Default Segment File: $STEIN.#6539  
+Pages allocated: 8  
+Pages Maximum: 1024  Bytes 
+Used: 13364 (0%)  
+Bytes Maximum: 2097152
+Current volume: $GERT.STEIN
+Saved volume: $GERT.STEINUserid: 6,66  
+Username: SUPPORT.STEIN  Security: "UUUU
