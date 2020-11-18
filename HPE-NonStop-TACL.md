@@ -108,7 +108,9 @@ The exclamation point (!) command recalls a specific command like the ? command 
 18> USERS PAYROLL.* 
 19> ! -8
 19> USERS SUPPORT.STEIN 
-20> ! US20> USERS * 
+20> ! US
+20> USERS * 
+
 
 
 
