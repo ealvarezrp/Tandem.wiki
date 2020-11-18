@@ -37,3 +37,19 @@ LOGON SUPPORT.STEIN
        *ERROR* Invalid user name or password
 
 3. TACL Logging Off With TACL
+LOGOFF
+
+4. Changing Your Password 
+    4> PASSWORD BASKET 
+    THE PASSWORD FOR USER (006,066) HAS BEEN CHANGED
+
+
+### A Successful Logon
+
+Good Morning. Welcome to \MELTACL (T9205D10 - 08JUN92), 
+Operating System D10COPYRIGHT TANDEM COMPUTERS INCORPORATED 1985, 1987, 1988, 1989, 1991, 1992CPU 1, backup process in CPU 2February 20, 1992 9:15:23
+(Invoking $SYSTEM.SYSTEM.TACLLOCL)(Invoking $GERT.STEIN.TACLCSTM)1> 
+
+2> LOGON SUPPORT.ALICE
+Password:
+
